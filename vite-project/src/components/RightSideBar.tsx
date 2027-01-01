@@ -1,6 +1,8 @@
 export function RightSideBar(){
     return(
-        <div>
+        <div style = {{
+            border : "2px gray"
+        }}>
             heyyyyyyyyyyyyyyyyyyyyyyyyy
         </div>
     )
